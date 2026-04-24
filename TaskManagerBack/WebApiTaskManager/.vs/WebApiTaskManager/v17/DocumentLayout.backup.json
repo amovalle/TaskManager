@@ -1,0 +1,379 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Documentos\\DesarrolloWeb\\Proyectos\\TaskManagerBack\\WebApiTaskManager\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{D29DEC55-BF15-4277-A532-7C360260A076}|WebApiTaskManager\\WebApiTaskManager.csproj|d:\\documentos\\desarrolloweb\\proyectos\\taskmanagerback\\webapitaskmanager\\webapitaskmanager\\controllers\\taskscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D29DEC55-BF15-4277-A532-7C360260A076}|WebApiTaskManager\\WebApiTaskManager.csproj|solutionrelative:webapitaskmanager\\controllers\\taskscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D29DEC55-BF15-4277-A532-7C360260A076}|WebApiTaskManager\\WebApiTaskManager.csproj|d:\\documentos\\desarrolloweb\\proyectos\\taskmanagerback\\webapitaskmanager\\webapitaskmanager\\services\\tasksservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D29DEC55-BF15-4277-A532-7C360260A076}|WebApiTaskManager\\WebApiTaskManager.csproj|solutionrelative:webapitaskmanager\\services\\tasksservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D29DEC55-BF15-4277-A532-7C360260A076}|WebApiTaskManager\\WebApiTaskManager.csproj|d:\\documentos\\desarrolloweb\\proyectos\\taskmanagerback\\webapitaskmanager\\webapitaskmanager\\controllers\\userscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D29DEC55-BF15-4277-A532-7C360260A076}|WebApiTaskManager\\WebApiTaskManager.csproj|solutionrelative:webapitaskmanager\\controllers\\userscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D29DEC55-BF15-4277-A532-7C360260A076}|WebApiTaskManager\\WebApiTaskManager.csproj|d:\\documentos\\desarrolloweb\\proyectos\\taskmanagerback\\webapitaskmanager\\webapitaskmanager\\services\\usersservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D29DEC55-BF15-4277-A532-7C360260A076}|WebApiTaskManager\\WebApiTaskManager.csproj|solutionrelative:webapitaskmanager\\services\\usersservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D29DEC55-BF15-4277-A532-7C360260A076}|WebApiTaskManager\\WebApiTaskManager.csproj|d:\\documentos\\desarrolloweb\\proyectos\\taskmanagerback\\webapitaskmanager\\webapitaskmanager\\repositories\\taskstatusrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D29DEC55-BF15-4277-A532-7C360260A076}|WebApiTaskManager\\WebApiTaskManager.csproj|solutionrelative:webapitaskmanager\\repositories\\taskstatusrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D29DEC55-BF15-4277-A532-7C360260A076}|WebApiTaskManager\\WebApiTaskManager.csproj|d:\\documentos\\desarrolloweb\\proyectos\\taskmanagerback\\webapitaskmanager\\webapitaskmanager\\controllers\\taskstatuscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D29DEC55-BF15-4277-A532-7C360260A076}|WebApiTaskManager\\WebApiTaskManager.csproj|solutionrelative:webapitaskmanager\\controllers\\taskstatuscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D29DEC55-BF15-4277-A532-7C360260A076}|WebApiTaskManager\\WebApiTaskManager.csproj|d:\\documentos\\desarrolloweb\\proyectos\\taskmanagerback\\webapitaskmanager\\webapitaskmanager\\repositories\\interfaces\\itaskstatusrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D29DEC55-BF15-4277-A532-7C360260A076}|WebApiTaskManager\\WebApiTaskManager.csproj|solutionrelative:webapitaskmanager\\repositories\\interfaces\\itaskstatusrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D29DEC55-BF15-4277-A532-7C360260A076}|WebApiTaskManager\\WebApiTaskManager.csproj|d:\\documentos\\desarrolloweb\\proyectos\\taskmanagerback\\webapitaskmanager\\webapitaskmanager\\services\\taskstatusservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D29DEC55-BF15-4277-A532-7C360260A076}|WebApiTaskManager\\WebApiTaskManager.csproj|solutionrelative:webapitaskmanager\\services\\taskstatusservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D29DEC55-BF15-4277-A532-7C360260A076}|WebApiTaskManager\\WebApiTaskManager.csproj|d:\\documentos\\desarrolloweb\\proyectos\\taskmanagerback\\webapitaskmanager\\webapitaskmanager\\models\\taskstatus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D29DEC55-BF15-4277-A532-7C360260A076}|WebApiTaskManager\\WebApiTaskManager.csproj|solutionrelative:webapitaskmanager\\models\\taskstatus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D29DEC55-BF15-4277-A532-7C360260A076}|WebApiTaskManager\\WebApiTaskManager.csproj|d:\\documentos\\desarrolloweb\\proyectos\\taskmanagerback\\webapitaskmanager\\webapitaskmanager\\repositories\\tasksrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D29DEC55-BF15-4277-A532-7C360260A076}|WebApiTaskManager\\WebApiTaskManager.csproj|solutionrelative:webapitaskmanager\\repositories\\tasksrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D29DEC55-BF15-4277-A532-7C360260A076}|WebApiTaskManager\\WebApiTaskManager.csproj|d:\\documentos\\desarrolloweb\\proyectos\\taskmanagerback\\webapitaskmanager\\webapitaskmanager\\dtos\\tasksdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D29DEC55-BF15-4277-A532-7C360260A076}|WebApiTaskManager\\WebApiTaskManager.csproj|solutionrelative:webapitaskmanager\\dtos\\tasksdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D29DEC55-BF15-4277-A532-7C360260A076}|WebApiTaskManager\\WebApiTaskManager.csproj|d:\\documentos\\desarrolloweb\\proyectos\\taskmanagerback\\webapitaskmanager\\webapitaskmanager\\dtos\\usersdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D29DEC55-BF15-4277-A532-7C360260A076}|WebApiTaskManager\\WebApiTaskManager.csproj|solutionrelative:webapitaskmanager\\dtos\\usersdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D29DEC55-BF15-4277-A532-7C360260A076}|WebApiTaskManager\\WebApiTaskManager.csproj|d:\\documentos\\desarrolloweb\\proyectos\\taskmanagerback\\webapitaskmanager\\webapitaskmanager\\dtos\\userscreatedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D29DEC55-BF15-4277-A532-7C360260A076}|WebApiTaskManager\\WebApiTaskManager.csproj|solutionrelative:webapitaskmanager\\dtos\\userscreatedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D29DEC55-BF15-4277-A532-7C360260A076}|WebApiTaskManager\\WebApiTaskManager.csproj|d:\\documentos\\desarrolloweb\\proyectos\\taskmanagerback\\webapitaskmanager\\webapitaskmanager\\dtos\\taskscreatedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D29DEC55-BF15-4277-A532-7C360260A076}|WebApiTaskManager\\WebApiTaskManager.csproj|solutionrelative:webapitaskmanager\\dtos\\taskscreatedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D29DEC55-BF15-4277-A532-7C360260A076}|WebApiTaskManager\\WebApiTaskManager.csproj|d:\\documentos\\desarrolloweb\\proyectos\\taskmanagerback\\webapitaskmanager\\webapitaskmanager\\configurations\\dependencyinjection.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D29DEC55-BF15-4277-A532-7C360260A076}|WebApiTaskManager\\WebApiTaskManager.csproj|solutionrelative:webapitaskmanager\\configurations\\dependencyinjection.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D29DEC55-BF15-4277-A532-7C360260A076}|WebApiTaskManager\\WebApiTaskManager.csproj|d:\\documentos\\desarrolloweb\\proyectos\\taskmanagerback\\webapitaskmanager\\webapitaskmanager\\dtos\\taskstatusdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D29DEC55-BF15-4277-A532-7C360260A076}|WebApiTaskManager\\WebApiTaskManager.csproj|solutionrelative:webapitaskmanager\\dtos\\taskstatusdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D29DEC55-BF15-4277-A532-7C360260A076}|WebApiTaskManager\\WebApiTaskManager.csproj|d:\\documentos\\desarrolloweb\\proyectos\\taskmanagerback\\webapitaskmanager\\webapitaskmanager\\models\\tasks.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D29DEC55-BF15-4277-A532-7C360260A076}|WebApiTaskManager\\WebApiTaskManager.csproj|solutionrelative:webapitaskmanager\\models\\tasks.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D29DEC55-BF15-4277-A532-7C360260A076}|WebApiTaskManager\\WebApiTaskManager.csproj|d:\\documentos\\desarrolloweb\\proyectos\\taskmanagerback\\webapitaskmanager\\webapitaskmanager\\models\\users.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D29DEC55-BF15-4277-A532-7C360260A076}|WebApiTaskManager\\WebApiTaskManager.csproj|solutionrelative:webapitaskmanager\\models\\users.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D29DEC55-BF15-4277-A532-7C360260A076}|WebApiTaskManager\\WebApiTaskManager.csproj|d:\\documentos\\desarrolloweb\\proyectos\\taskmanagerback\\webapitaskmanager\\webapitaskmanager\\models\\taskmanagercontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D29DEC55-BF15-4277-A532-7C360260A076}|WebApiTaskManager\\WebApiTaskManager.csproj|solutionrelative:webapitaskmanager\\models\\taskmanagercontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D29DEC55-BF15-4277-A532-7C360260A076}|WebApiTaskManager\\WebApiTaskManager.csproj|d:\\documentos\\desarrolloweb\\proyectos\\taskmanagerback\\webapitaskmanager\\webapitaskmanager\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D29DEC55-BF15-4277-A532-7C360260A076}|WebApiTaskManager\\WebApiTaskManager.csproj|solutionrelative:webapitaskmanager\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D29DEC55-BF15-4277-A532-7C360260A076}|WebApiTaskManager\\WebApiTaskManager.csproj|d:\\documentos\\desarrolloweb\\proyectos\\taskmanagerback\\webapitaskmanager\\webapitaskmanager\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{D29DEC55-BF15-4277-A532-7C360260A076}|WebApiTaskManager\\WebApiTaskManager.csproj|solutionrelative:webapitaskmanager\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "TasksController.cs",
+              "DocumentMoniker": "D:\\Documentos\\DesarrolloWeb\\Proyectos\\TaskManagerBack\\WebApiTaskManager\\WebApiTaskManager\\Controllers\\TasksController.cs",
+              "RelativeDocumentMoniker": "WebApiTaskManager\\Controllers\\TasksController.cs",
+              "ToolTip": "D:\\Documentos\\DesarrolloWeb\\Proyectos\\TaskManagerBack\\WebApiTaskManager\\WebApiTaskManager\\Controllers\\TasksController.cs",
+              "RelativeToolTip": "WebApiTaskManager\\Controllers\\TasksController.cs",
+              "ViewState": "AgIAACAAAAAAAAAAAAAwwEgAAABTAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-24T02:11:52.478Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "UsersController.cs",
+              "DocumentMoniker": "D:\\Documentos\\DesarrolloWeb\\Proyectos\\TaskManagerBack\\WebApiTaskManager\\WebApiTaskManager\\Controllers\\UsersController.cs",
+              "RelativeDocumentMoniker": "WebApiTaskManager\\Controllers\\UsersController.cs",
+              "ToolTip": "D:\\Documentos\\DesarrolloWeb\\Proyectos\\TaskManagerBack\\WebApiTaskManager\\WebApiTaskManager\\Controllers\\UsersController.cs",
+              "RelativeToolTip": "WebApiTaskManager\\Controllers\\UsersController.cs",
+              "ViewState": "AgIAADQAAAAAAAAAAAAcwEQAAABLAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-24T02:11:53.424Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "TasksService.cs",
+              "DocumentMoniker": "D:\\Documentos\\DesarrolloWeb\\Proyectos\\TaskManagerBack\\WebApiTaskManager\\WebApiTaskManager\\Services\\TasksService.cs",
+              "RelativeDocumentMoniker": "WebApiTaskManager\\Services\\TasksService.cs",
+              "ToolTip": "D:\\Documentos\\DesarrolloWeb\\Proyectos\\TaskManagerBack\\WebApiTaskManager\\WebApiTaskManager\\Services\\TasksService.cs",
+              "RelativeToolTip": "WebApiTaskManager\\Services\\TasksService.cs",
+              "ViewState": "AgIAAHUAAAAAAAAAAIAwwD0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-23T23:32:14.148Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ITaskStatusRepository.cs",
+              "DocumentMoniker": "D:\\Documentos\\DesarrolloWeb\\Proyectos\\TaskManagerBack\\WebApiTaskManager\\WebApiTaskManager\\Repositories\\Interfaces\\ITaskStatusRepository.cs",
+              "RelativeDocumentMoniker": "WebApiTaskManager\\Repositories\\Interfaces\\ITaskStatusRepository.cs",
+              "ToolTip": "D:\\Documentos\\DesarrolloWeb\\Proyectos\\TaskManagerBack\\WebApiTaskManager\\WebApiTaskManager\\Repositories\\Interfaces\\ITaskStatusRepository.cs",
+              "RelativeToolTip": "WebApiTaskManager\\Repositories\\Interfaces\\ITaskStatusRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwAgAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-24T00:19:42.603Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "TaskStatusRepository.cs",
+              "DocumentMoniker": "D:\\Documentos\\DesarrolloWeb\\Proyectos\\TaskManagerBack\\WebApiTaskManager\\WebApiTaskManager\\Repositories\\TaskStatusRepository.cs",
+              "RelativeDocumentMoniker": "WebApiTaskManager\\Repositories\\TaskStatusRepository.cs",
+              "ToolTip": "D:\\Documentos\\DesarrolloWeb\\Proyectos\\TaskManagerBack\\WebApiTaskManager\\WebApiTaskManager\\Repositories\\TaskStatusRepository.cs",
+              "RelativeToolTip": "WebApiTaskManager\\Repositories\\TaskStatusRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-24T00:20:13.975Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "TaskStatusController.cs",
+              "DocumentMoniker": "D:\\Documentos\\DesarrolloWeb\\Proyectos\\TaskManagerBack\\WebApiTaskManager\\WebApiTaskManager\\Controllers\\TaskStatusController.cs",
+              "RelativeDocumentMoniker": "WebApiTaskManager\\Controllers\\TaskStatusController.cs",
+              "ToolTip": "D:\\Documentos\\DesarrolloWeb\\Proyectos\\TaskManagerBack\\WebApiTaskManager\\WebApiTaskManager\\Controllers\\TaskStatusController.cs",
+              "RelativeToolTip": "WebApiTaskManager\\Controllers\\TaskStatusController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAABHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-24T00:24:31.353Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "TaskStatusService.cs",
+              "DocumentMoniker": "D:\\Documentos\\DesarrolloWeb\\Proyectos\\TaskManagerBack\\WebApiTaskManager\\WebApiTaskManager\\Services\\TaskStatusService.cs",
+              "RelativeDocumentMoniker": "WebApiTaskManager\\Services\\TaskStatusService.cs",
+              "ToolTip": "D:\\Documentos\\DesarrolloWeb\\Proyectos\\TaskManagerBack\\WebApiTaskManager\\WebApiTaskManager\\Services\\TaskStatusService.cs",
+              "RelativeToolTip": "WebApiTaskManager\\Services\\TaskStatusService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-24T00:23:56.468Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "UsersService.cs",
+              "DocumentMoniker": "D:\\Documentos\\DesarrolloWeb\\Proyectos\\TaskManagerBack\\WebApiTaskManager\\WebApiTaskManager\\Services\\UsersService.cs",
+              "RelativeDocumentMoniker": "WebApiTaskManager\\Services\\UsersService.cs",
+              "ToolTip": "D:\\Documentos\\DesarrolloWeb\\Proyectos\\TaskManagerBack\\WebApiTaskManager\\WebApiTaskManager\\Services\\UsersService.cs",
+              "RelativeToolTip": "WebApiTaskManager\\Services\\UsersService.cs",
+              "ViewState": "AgIAADsAAAAAAAAAAAAIwFwAAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-24T02:25:32.373Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "TaskStatus.cs",
+              "DocumentMoniker": "D:\\Documentos\\DesarrolloWeb\\Proyectos\\TaskManagerBack\\WebApiTaskManager\\WebApiTaskManager\\Models\\TaskStatus.cs",
+              "RelativeDocumentMoniker": "WebApiTaskManager\\Models\\TaskStatus.cs",
+              "ToolTip": "D:\\Documentos\\DesarrolloWeb\\Proyectos\\TaskManagerBack\\WebApiTaskManager\\WebApiTaskManager\\Models\\TaskStatus.cs",
+              "RelativeToolTip": "WebApiTaskManager\\Models\\TaskStatus.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-24T00:16:15.795Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "TasksRepository.cs",
+              "DocumentMoniker": "D:\\Documentos\\DesarrolloWeb\\Proyectos\\TaskManagerBack\\WebApiTaskManager\\WebApiTaskManager\\Repositories\\TasksRepository.cs",
+              "RelativeDocumentMoniker": "WebApiTaskManager\\Repositories\\TasksRepository.cs",
+              "ToolTip": "D:\\Documentos\\DesarrolloWeb\\Proyectos\\TaskManagerBack\\WebApiTaskManager\\WebApiTaskManager\\Repositories\\TasksRepository.cs",
+              "RelativeToolTip": "WebApiTaskManager\\Repositories\\TasksRepository.cs",
+              "ViewState": "AgIAAB4AAAAAAAAAAAAcwCwAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-23T23:39:46.808Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "TasksCreateDTO.cs",
+              "DocumentMoniker": "D:\\Documentos\\DesarrolloWeb\\Proyectos\\TaskManagerBack\\WebApiTaskManager\\WebApiTaskManager\\DTOs\\TasksCreateDTO.cs",
+              "RelativeDocumentMoniker": "WebApiTaskManager\\DTOs\\TasksCreateDTO.cs",
+              "ToolTip": "D:\\Documentos\\DesarrolloWeb\\Proyectos\\TaskManagerBack\\WebApiTaskManager\\WebApiTaskManager\\DTOs\\TasksCreateDTO.cs",
+              "RelativeToolTip": "WebApiTaskManager\\DTOs\\TasksCreateDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-24T00:27:27.601Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "TasksDTO.cs",
+              "DocumentMoniker": "D:\\Documentos\\DesarrolloWeb\\Proyectos\\TaskManagerBack\\WebApiTaskManager\\WebApiTaskManager\\DTOs\\TasksDTO.cs",
+              "RelativeDocumentMoniker": "WebApiTaskManager\\DTOs\\TasksDTO.cs",
+              "ToolTip": "D:\\Documentos\\DesarrolloWeb\\Proyectos\\TaskManagerBack\\WebApiTaskManager\\WebApiTaskManager\\DTOs\\TasksDTO.cs",
+              "RelativeToolTip": "WebApiTaskManager\\DTOs\\TasksDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-24T00:18:44.405Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "UsersCreateDTO.cs",
+              "DocumentMoniker": "D:\\Documentos\\DesarrolloWeb\\Proyectos\\TaskManagerBack\\WebApiTaskManager\\WebApiTaskManager\\DTOs\\UsersCreateDTO.cs",
+              "RelativeDocumentMoniker": "WebApiTaskManager\\DTOs\\UsersCreateDTO.cs",
+              "ToolTip": "D:\\Documentos\\DesarrolloWeb\\Proyectos\\TaskManagerBack\\WebApiTaskManager\\WebApiTaskManager\\DTOs\\UsersCreateDTO.cs",
+              "RelativeToolTip": "WebApiTaskManager\\DTOs\\UsersCreateDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-24T00:31:43.924Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "UsersDTO.cs",
+              "DocumentMoniker": "D:\\Documentos\\DesarrolloWeb\\Proyectos\\TaskManagerBack\\WebApiTaskManager\\WebApiTaskManager\\DTOs\\UsersDTO.cs",
+              "RelativeDocumentMoniker": "WebApiTaskManager\\DTOs\\UsersDTO.cs",
+              "ToolTip": "D:\\Documentos\\DesarrolloWeb\\Proyectos\\TaskManagerBack\\WebApiTaskManager\\WebApiTaskManager\\DTOs\\UsersDTO.cs",
+              "RelativeToolTip": "WebApiTaskManager\\DTOs\\UsersDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-24T02:19:31.279Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "DependencyInjection.cs",
+              "DocumentMoniker": "D:\\Documentos\\DesarrolloWeb\\Proyectos\\TaskManagerBack\\WebApiTaskManager\\WebApiTaskManager\\Configurations\\DependencyInjection.cs",
+              "RelativeDocumentMoniker": "WebApiTaskManager\\Configurations\\DependencyInjection.cs",
+              "ToolTip": "D:\\Documentos\\DesarrolloWeb\\Proyectos\\TaskManagerBack\\WebApiTaskManager\\WebApiTaskManager\\Configurations\\DependencyInjection.cs",
+              "RelativeToolTip": "WebApiTaskManager\\Configurations\\DependencyInjection.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-24T00:25:00.36Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "TaskStatusDTO.cs",
+              "DocumentMoniker": "D:\\Documentos\\DesarrolloWeb\\Proyectos\\TaskManagerBack\\WebApiTaskManager\\WebApiTaskManager\\DTOs\\TaskStatusDTO.cs",
+              "RelativeDocumentMoniker": "WebApiTaskManager\\DTOs\\TaskStatusDTO.cs",
+              "ToolTip": "D:\\Documentos\\DesarrolloWeb\\Proyectos\\TaskManagerBack\\WebApiTaskManager\\WebApiTaskManager\\DTOs\\TaskStatusDTO.cs",
+              "RelativeToolTip": "WebApiTaskManager\\DTOs\\TaskStatusDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-24T00:18:51.982Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Users.cs",
+              "DocumentMoniker": "D:\\Documentos\\DesarrolloWeb\\Proyectos\\TaskManagerBack\\WebApiTaskManager\\WebApiTaskManager\\Models\\Users.cs",
+              "RelativeDocumentMoniker": "WebApiTaskManager\\Models\\Users.cs",
+              "ToolTip": "D:\\Documentos\\DesarrolloWeb\\Proyectos\\TaskManagerBack\\WebApiTaskManager\\WebApiTaskManager\\Models\\Users.cs",
+              "RelativeToolTip": "WebApiTaskManager\\Models\\Users.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-24T00:16:31.515Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Tasks.cs",
+              "DocumentMoniker": "D:\\Documentos\\DesarrolloWeb\\Proyectos\\TaskManagerBack\\WebApiTaskManager\\WebApiTaskManager\\Models\\Tasks.cs",
+              "RelativeDocumentMoniker": "WebApiTaskManager\\Models\\Tasks.cs",
+              "ToolTip": "D:\\Documentos\\DesarrolloWeb\\Proyectos\\TaskManagerBack\\WebApiTaskManager\\WebApiTaskManager\\Models\\Tasks.cs",
+              "RelativeToolTip": "WebApiTaskManager\\Models\\Tasks.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-24T00:16:08.126Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "TaskManagerContext.cs",
+              "DocumentMoniker": "D:\\Documentos\\DesarrolloWeb\\Proyectos\\TaskManagerBack\\WebApiTaskManager\\WebApiTaskManager\\Models\\TaskManagerContext.cs",
+              "RelativeDocumentMoniker": "WebApiTaskManager\\Models\\TaskManagerContext.cs",
+              "ToolTip": "D:\\Documentos\\DesarrolloWeb\\Proyectos\\TaskManagerBack\\WebApiTaskManager\\WebApiTaskManager\\Models\\TaskManagerContext.cs",
+              "RelativeToolTip": "WebApiTaskManager\\Models\\TaskManagerContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-24T00:11:09.929Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\Documentos\\DesarrolloWeb\\Proyectos\\TaskManagerBack\\WebApiTaskManager\\WebApiTaskManager\\Program.cs",
+              "RelativeDocumentMoniker": "WebApiTaskManager\\Program.cs",
+              "ToolTip": "D:\\Documentos\\DesarrolloWeb\\Proyectos\\TaskManagerBack\\WebApiTaskManager\\WebApiTaskManager\\Program.cs",
+              "RelativeToolTip": "WebApiTaskManager\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-23T23:49:09.971Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "appsettings.Development.json",
+              "DocumentMoniker": "D:\\Documentos\\DesarrolloWeb\\Proyectos\\TaskManagerBack\\WebApiTaskManager\\WebApiTaskManager\\appsettings.Development.json",
+              "RelativeDocumentMoniker": "WebApiTaskManager\\appsettings.Development.json",
+              "ToolTip": "D:\\Documentos\\DesarrolloWeb\\Proyectos\\TaskManagerBack\\WebApiTaskManager\\WebApiTaskManager\\appsettings.Development.json",
+              "RelativeToolTip": "WebApiTaskManager\\appsettings.Development.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-04-23T23:27:52.82Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

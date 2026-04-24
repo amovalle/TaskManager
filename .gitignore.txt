@@ -1,0 +1,14 @@
+# Angular
+TaskManagerFront/node_modules/
+TaskManagerFront/dist/
+
+# .NET
+TaskManagerBack/bin/
+TaskManagerBack/obj/
+
+# Visual Studio
+.vs/
+
+# Archivos de sistema
+*.log
+*.tmp
